@@ -1,24 +1,27 @@
-# ADE Homebrew Tap
+# DAEX Homebrew Tap
 
-Official Homebrew tap for [ADE](https://github.com/arul28/ADE) — the agent development environment.
+Official Homebrew tap for [DAEX](https://github.com/arul28/DAEX) (formerly ADE).
 
 ## Install
 
 ```bash
-brew install --cask arul28/ade/ade
+brew install --cask arul28/daex/daex
 ```
 
-This installs the same signed + notarized universal DMG published on
-[GitHub Releases](https://github.com/arul28/ADE/releases/latest) and places
-**ADE.app** in `/Applications`, exactly like a manual DMG install. ADE keeps
-itself current afterwards through its built-in auto-updater.
+This installs the same signed and notarized DMG published on
+[GitHub Releases](https://github.com/arul28/DAEX/releases/latest) and puts the
+app in `/Applications`, like a manual DMG install. DAEX keeps itself current
+afterwards through its built-in auto-updater.
 
 ## Upgrade / uninstall
 
 ```bash
-brew upgrade --cask ade     # pick up a newer cask version
-brew uninstall --cask ade   # remove the app
-brew uninstall --cask ade --zap   # remove the app plus local ADE state
+brew upgrade --cask daex          # pick up a newer cask version
+brew uninstall --cask daex        # remove the app
+brew uninstall --cask daex --zap  # remove the app plus local DAEX state
 ```
 
-The cask version is bumped automatically as part of the ADE release flow.
+Installed it as `ade` from `arul28/ade`? `brew upgrade` moves it to `daex` by
+itself (`cask_renames.json`).
+
+The cask version is bumped automatically as part of the DAEX release flow.
