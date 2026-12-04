@@ -1,10 +1,10 @@
 cask "daex" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.137"
-  sha256 arm: "36e764bf754093fa55b1eb56a8c3f9b7058c69842edd26fc7be69995daf1161c", intel: "7380ed6180b8df031874e02769355aa4e6a33559433734499118f8786c3ff915"
+  version "1.2.138"
+  sha256 arm: "de540d8aed662a2da1521aca1c694fcf7a93e426f7253f81bfc4520ecac910b7", intel: "3f2df81ea66eb448b871004d0a2ea39505aeaf35db6b400d944e169994c84fcb"
 
-  url "https://github.com/arul28/DAEX/releases/download/v#{version}/ADE-#{version}-#{arch}.dmg"
+  url "https://github.com/arul28/DAEX/releases/download/v#{version}/DAEX-#{version}-#{arch}.dmg"
   name "DAEX"
   desc "Agent development environment for orchestrating coding agents, lanes, and PRs"
   homepage "https://github.com/arul28/DAEX"
@@ -18,6 +18,11 @@ cask "daex" do
   depends_on macos: :ventura
 
   app "ADE.app"
+  # `daex` is the command's name; `ade` stays its alias. The app puts `ade`
+  # on PATH itself (~/.local/bin, adeCliAutoInstall.ts), so only `daex` is
+  # linked here. Releases before the rename have no bin/daex: do not point
+  # this script at one.
+  binary "#{appdir}/ADE.app/Contents/Resources/ade-cli/bin/daex"
 
   zap trash: [
     "~/Library/Application Support/ADE",
