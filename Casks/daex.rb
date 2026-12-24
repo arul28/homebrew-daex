@@ -1,8 +1,8 @@
 cask "daex" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.152"
-  sha256 arm: "06ce34d1a3af535d52c3682201d6e0f7c74e1c435389c5e5510da02f16e5b313", intel: "d51771afc2ad20a3770cfc1827c0ac23381ebdc07e144c43b54d0ef628813713"
+  version "1.2.153"
+  sha256 arm: "91f1d68ccb9bf4e268a0261bbef2a4beef4feaa8d9a44bb51a9c80be96fa8a13", intel: "27a77e83464b315462e0b1484a2ce922091e1dbf545bf03db764783ab45dc199"
 
   url "https://github.com/arul28/DAEX/releases/download/v#{version}/DAEX-#{version}-#{arch}.dmg"
   name "DAEX"
